@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1760235560 source:c:\users\user\documents\c++_code\james\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<iomanip>
+	<fstream>
+	<sstream>
+	<ctime>
+	<algorithm>
+	<tuple>
+	<cstdlib>
+	<limits>
+

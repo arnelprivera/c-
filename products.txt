@@ -1,0 +1,25 @@
+1,Laptop Gaming,1261,Laptop,17
+2,Drone Mavic Pro,1036,Drone,108
+3,Canon Camera,872,Camera,12
+4,Iphone X - Black,125,Phone,15
+5,Logitech Keyboard,152,Accessories,30
+6,Acer Monitor,90,Monitor,10
+7,Ipad Gen-6,923,Tablet,7
+8,Razer Mamba Mouse,57,Mouse,20
+9,Logitech G Pro Wireless,89,Mouse,18
+10,ROG Strix GL504GV,1362,Laptop,5
+11,Samsung Monitor,92,Monitor,9
+12,ROG Phone,129,Phone,15
+13,Samsung Galaxy S21,799,Phone,20
+14,MacBook Air M2,999,Laptop,12
+15,iPad Pro 12.9,1099,Tablet,6
+16,Nikon DSLR,650,Camera,8
+17,Logitech MX Master Mouse,99,Mouse,25
+18,Dell UltraSharp Monitor,450,Monitor,4
+19,Wireless Earbuds Pro,199,Accessories,35
+20,DJI Mini Drone,499,Drone,10
+21,Sony A7 Camera,1898,Camera,3
+22,Samsung Galaxy Tab S8,699,Tablet,9
+23,HP Pavilion Laptop,599,Laptop,18
+24,Apple Magic Keyboard,99,Accessories,22
+25,Google Pixel 7,599,Phone,27
